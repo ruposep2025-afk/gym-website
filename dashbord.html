@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>User Dashbord</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h2>Welcome To Power Gym</h2>
+
+        <div id="info"></div>
+
+        <h3>Facilities</h3>
+        <ul>
+            <li>Personal Trainig Advice</li>
+            <li>Male & Female Separate Fitness Guide</li>
+            <li>Daily Diet Plan (3 Meals)</li>
+        </ul>
+
+        <a href="rules.html">Gym Rules</a>
+
+        <script>
+            let user = JSON.parse(localStorage.getItem("currentUser"));
+            document.getElementById("info").innerHTML =
+            Name: ${user.name}<br>
+            Member ID: ${user.id}<br>
+            Membership: ${user.membership}
+            ;
+            
+        </script>
+    </body>
+</html>

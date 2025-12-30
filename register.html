@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Gym Registration</title>
+        <link rel = "stylesheet" href = "style.css">
+    </head>
+    <body>
+        <h2>Gym Membership Registration</h2>
+        <form id = "regRorm">
+            <input type="text" id="name"
+            placeholder="Name" required>
+            <input type="number" id="age"
+            placeholder="Age" required>
+            <input type="number" ud="weight"
+            placeholder="Weight" required>
+
+            <select id="gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+
+            <select id="membership">
+                <option value="silver">Silver (1 month $50)</option>
+                <option value="gold">Gold (6 month $250)</option>
+                <option value="platinum">Platinum (1 year $500)</option>
+            </select>
+
+            <input type="password" id="password"
+            placeholder="Password" required>
+
+            <button type="submit">Registration</button>
+        </form>
+        <p id="result"></p>
+
+        <script src="script.js"></script>
+    </body>
+</html>

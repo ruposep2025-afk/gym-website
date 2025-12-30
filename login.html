@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>User Login</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <h2>User Login</h2>
+        <iput type="text" id="loginId"
+        placeholder="Member ID">
+        <input type="password" id="loginPass"
+        placeholder="Password">
+        <button onclick="login()">Login</button>
+
+        <p id="msg"></p>
+
+        <script src="script.js"></script>
+        <script>
+            function login(){
+                let members = 
+                JSON.parse(localStorage.getItem("members")) || [];
+                let id = loginId.value;
+                let pass = loginPass.value;
+
+                let user = members.find(m => m.id === id && m.password === pass);
+
+                if(user){
+                    localStorage.setItem("currentuser", JSON.stringify(user));
+                    window.location.href = "dashboard.html";
+                } else {
+                    meg.innerText = "Invalid ID or Worng Password. Try Again!";
+                }
+            }
+        </script>
+    </iput>
+    </body>
+</html>

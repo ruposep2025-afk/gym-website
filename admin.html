@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Admin Panel</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+
+        <h2>Admin Login</h2>
+        <input type="password" id="adminPass"
+        placeholder="Admin Password">
+        <button onclick="adminLogin()">Login</button>
+
+        <div id="panel"></div>
+        
+        <script>
+            function adminLogin(){
+                if(adminPass.value == "admin123"){
+                    let income = members.reduce((sum,m)=> {
+                        return sum + (m.membership=="silver"?50:m.membership=="gold"?250:m.membership=="platinum"?500);
+                    },0);
+
+                    panel.innerHTML = 
+                    Total Members: ${members.length}<br>
+                    Total Income: $${income}
+                    ;
+                }
+            }
+        </script>
+    </body>
+</html>
